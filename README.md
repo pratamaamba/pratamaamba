@@ -1,8 +1,27 @@
 ﻿# Amba Pratama
 
-Systems engineer in Bandung. I work on small infrastructure tools, reliable restores, and the boring details that make a run reproducible.
+Systems engineer and full stack builder in Bandung. I work across the stack: shape the interface, build the API and data flow, then make sure the service behaves on a real Linux box.
 
-**Portfolio:** [amba-pratama.vercel.app](https://amba-pratama.vercel.app/) · **Writing:** [amba-writes.vercel.app](https://amba-writes.vercel.app/) · **Source:** [portfolio](https://github.com/pratamaamba/portfolio)
+[![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
+[![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=222)](https://developer.mozilla.org/en-US/docs/Web/JavaScript)
+[![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://www.python.org/)
+[![Go](https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white)](https://go.dev/)
+[![Rust](https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white)](https://www.rust-lang.org/)
+[![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=222)](https://kernel.org/)
+
+**Portfolio:** [amba-pratama.vercel.app](https://amba-pratama.vercel.app/) · **Writing:** [amba-writes.vercel.app](https://amba-writes.vercel.app/) · **Portfolio source:** [portfolio](https://github.com/pratamaamba/portfolio)
+
+## What I work with
+
+| Area | Toolbox |
+| --- | --- |
+| Languages | TypeScript, JavaScript, Python, Go, Rust, Bash, SQL |
+| Frontend | React, Next.js, HTML, CSS, responsive layouts, accessibility |
+| Backend | Node.js, REST APIs, request validation, auth flows, command-line tools |
+| Data | PostgreSQL, SQLite, JSON, CSV, logs, manifests |
+| Systems | Linux, Docker, Git, CI, observability, storage and recovery workflows |
+
+I like taking a feature from the first screen through the service boundary and into the operational notes. My projects range from small UI and API work to local tooling for logs, archives, timing and recovery.
 
 ## Reliability and operations
 
