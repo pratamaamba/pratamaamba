@@ -1,45 +1,63 @@
-﻿# Amba Pratama
+﻿<p align="center">
+  <img src="assets/snakes-and-ladders.svg" alt="Build, ship, repeat: a small snakes and ladders board" width="100%" />
+</p>
 
-Systems engineer and full stack builder in Bandung. I work across the stack: shape the interface, build the API and data flow, then make sure the service behaves on a real Linux box.
+<p align="center">
+  <a href="https://amba-pratama.vercel.app/"><img src="https://img.shields.io/badge/PORTFOLIO-amba--pratama.vercel.app-14b8a6?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
+  <a href="https://amba-writes.vercel.app/"><img src="https://img.shields.io/badge/WRITING-Field%20notes-f59e0b?style=for-the-badge&logo=readme&logoColor=white" alt="Writing" /></a>
+  <img src="https://img.shields.io/badge/FOCUS-Full%20stack%20%2B%20systems-2563eb?style=for-the-badge" alt="Full stack and systems" />
+</p>
 
-[![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
-[![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=222)](https://developer.mozilla.org/en-US/docs/Web/JavaScript)
-[![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://www.python.org/)
-[![Go](https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white)](https://go.dev/)
-[![Rust](https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white)](https://www.rust-lang.org/)
-[![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=222)](https://kernel.org/)
+<h1 align="center">Amba Pratama</h1>
+<p align="center">Systems engineer · Full stack builder · Bandung, Indonesia</p>
 
-**Portfolio:** [amba-pratama.vercel.app](https://amba-pratama.vercel.app/) · **Writing:** [amba-writes.vercel.app](https://amba-writes.vercel.app/) · **Portfolio source:** [portfolio](https://github.com/pratamaamba/portfolio)
+## 🧰 Tech stack
 
-## What I work with
+<p>
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=222" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white" alt="Go" />
+  <img src="https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white" alt="Rust" />
+  <img src="https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnubash&logoColor=white" alt="Bash" />
+  <img src="https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white" alt="SQL" />
+</p>
 
-| Area | Toolbox |
-| --- | --- |
-| Languages | TypeScript, JavaScript, Python, Go, Rust, Bash, SQL |
-| Frontend | React, Next.js, HTML, CSS, responsive layouts, accessibility |
-| Backend | Node.js, REST APIs, request validation, auth flows, command-line tools |
-| Data | PostgreSQL, SQLite, JSON, CSV, logs, manifests |
-| Systems | Linux, Docker, Git, CI, observability, storage and recovery workflows |
+| Frontend | Backend and platform | Data and operations |
+| --- | --- | --- |
+| React · Next.js · HTML · CSS · responsive UI · accessibility | Node.js · REST APIs · validation · auth flows · CLI tools | PostgreSQL · SQLite · JSON · Linux · Docker · Git · CI · observability |
 
-I like taking a feature from the first screen through the service boundary and into the operational notes. My projects range from small UI and API work to local tooling for logs, archives, timing and recovery.
+I like taking a feature from the first screen through the API and data flow, then making sure it behaves on a real Linux box. My work ranges from interface details to storage, recovery and operational tooling.
 
-## Reliability and operations
+## ✨ Featured builds
 
-- [Log Monitor](https://github.com/pratamaamba/log-monitor) — group local logs by component and severity.
-- [Latency Sampler](https://github.com/pratamaamba/latency-sampler) — summarize small response-time runs without hiding failures.
-- [Telemetry Spool](https://github.com/pratamaamba/telemetry-spool) — compare rehearsal receipts from JSONL records.
-- [Storage Benchmark](https://github.com/pratamaamba/storage-benchmark) — bounded write and read-back measurements.
-- [Receipt Check](https://github.com/pratamaamba/receipt-check) — read-only manifest verification.
-- [Restore Board](https://github.com/pratamaamba/restore-board) — keep recovery work, holds and skips visible.
-- [Checkpoint Index](https://github.com/pratamaamba/checkpoint-index) — pair recovery points with read receipts.
-- [Mirror Cache](https://github.com/pratamaamba/mirror-cache) — inventory read-only archive copies.
+<table>
+  <tr>
+    <td width="50%"><strong><a href="https://amba-pratama.vercel.app/projects/telemetry-spool/">Telemetry Spool</a></strong><br/>Compare rehearsal receipts from compact JSONL records.</td>
+    <td width="50%"><strong><a href="https://amba-pratama.vercel.app/projects/checkpoint-index/">Checkpoint Index</a></strong><br/>Pair recovery points with read receipts.</td>
+  </tr>
+  <tr>
+    <td><strong><a href="https://amba-pratama.vercel.app/projects/frame-catalog/">Frame Catalog</a></strong><br/>Keep sleeve, frame and caption notes together.</td>
+    <td><strong><a href="https://amba-pratama.vercel.app/projects/slot-resolver/">Slot Resolver</a></strong><br/>Reconcile local event times with UTC receipts.</td>
+  </tr>
+  <tr>
+    <td><strong><a href="https://amba-pratama.vercel.app/projects/handoff-journal/">Handoff Journal</a></strong><br/>Track packet custody and transfer state.</td>
+    <td><strong><a href="https://amba-pratama.vercel.app/projects/manifest-sieve/">Manifest Sieve</a></strong><br/>Filter archived annotations without rewriting them.</td>
+  </tr>
+  <tr>
+    <td><strong><a href="https://amba-pratama.vercel.app/projects/packet-inspector/">Packet Inspector</a></strong><br/>Review revisions and workshop packet contents.</td>
+    <td><strong><a href="https://amba-pratama.vercel.app/projects/window-replay/">Window Replay</a></strong><br/>Keep planned slots separate from observed finishes.</td>
+  </tr>
+</table>
 
-## Archives and field tools
+## 🛠️ More projects
 
-- [Film Journal](https://github.com/pratamaamba/film-journal) · [Frame Notes](https://github.com/pratamaamba/frame-notes) · [Roll Indexer](https://github.com/pratamaamba/roll-indexer)
-- [Frame Catalog](https://github.com/pratamaamba/frame-catalog) · [Sleeve Audit](https://github.com/pratamaamba/sleeve-audit)
-- [Handoff Journal](https://github.com/pratamaamba/handoff-journal) · [Manifest Sieve](https://github.com/pratamaamba/manifest-sieve) · [Packet Inspector](https://github.com/pratamaamba/packet-inspector)
-- [Slot Resolver](https://github.com/pratamaamba/slot-resolver) · [Run Window](https://github.com/pratamaamba/run-window) · [Window Replay](https://github.com/pratamaamba/window-replay)
-- [Tiny Proxy](https://github.com/pratamaamba/tiny-proxy) · [Homelab](https://github.com/pratamaamba/homelab) · [Dotfiles](https://github.com/pratamaamba/dotfiles)
+- **Reliability:** [Log Monitor](https://github.com/pratamaamba/log-monitor) · [Latency Sampler](https://github.com/pratamaamba/latency-sampler) · [Storage Benchmark](https://github.com/pratamaamba/storage-benchmark) · [Receipt Check](https://github.com/pratamaamba/receipt-check) · [Restore Board](https://github.com/pratamaamba/restore-board) · [Mirror Cache](https://github.com/pratamaamba/mirror-cache)
+- **Archives:** [Film Journal](https://github.com/pratamaamba/film-journal) · [Frame Notes](https://github.com/pratamaamba/frame-notes) · [Roll Indexer](https://github.com/pratamaamba/roll-indexer) · [Sleeve Audit](https://github.com/pratamaamba/sleeve-audit)
+- **Systems:** [Run Window](https://github.com/pratamaamba/run-window) · [Tiny Proxy](https://github.com/pratamaamba/tiny-proxy) · [Homelab](https://github.com/pratamaamba/homelab) · [Dotfiles](https://github.com/pratamaamba/dotfiles)
 
-I keep notes about systems, film and field records on the [writing site](https://amba-writes.vercel.app/).
+## 🌱 Around the web
+
+[Portfolio](https://amba-pratama.vercel.app/) · [Field notes](https://amba-writes.vercel.app/) · [October Roll](https://amba-writes.vercel.app/photography/october-roll/) · [All repositories](https://github.com/pratamaamba?tab=repositories)
+
+<p align="center"><sub>Build carefully, leave a useful trail, and take the occasional ladder.</sub></p>
