@@ -1,16 +1,26 @@
-﻿# Amba
+﻿# Amba Pratama
 
-Linux tooling and small systems projects from Bandung.
+Systems engineer in Bandung. I work on small infrastructure tools, reliable restores, and the boring details that make a run reproducible.
 
-[My portfolio](https://amba-pratama.vercel.app/) · [Portfolio source](https://github.com/boengamba/portfolio)
+**Portfolio:** [amba-pratama.vercel.app](https://amba-pratama.vercel.app/) · **Writing:** [amba-writes.vercel.app](https://amba-writes.vercel.app/) · **Source:** [portfolio](https://github.com/pratamaamba/portfolio)
 
-## Small tools
+## Reliability and operations
 
-- [Telemetry Spool](https://github.com/pratamaamba/telemetry-spool) — inspect rehearsal receipts.
-- [Frame Catalog](https://github.com/pratamaamba/frame-catalog) — keep sleeve and frame notes together.
-- [Slot Resolver](https://github.com/pratamaamba/slot-resolver) — reconcile local slot times with UTC receipts.
-- [Handoff Journal](https://github.com/pratamaamba/handoff-journal) — track packet transfers.
-- [Manifest Sieve](https://github.com/pratamaamba/manifest-sieve) — filter retained manifest entries.
-- [Packet Inspector](https://github.com/pratamaamba/packet-inspector) — review small workshop packets.
+- [Log Monitor](https://github.com/pratamaamba/log-monitor) — group local logs by component and severity.
+- [Latency Sampler](https://github.com/pratamaamba/latency-sampler) — summarize small response-time runs without hiding failures.
+- [Telemetry Spool](https://github.com/pratamaamba/telemetry-spool) — compare rehearsal receipts from JSONL records.
+- [Storage Benchmark](https://github.com/pratamaamba/storage-benchmark) — bounded write and read-back measurements.
+- [Receipt Check](https://github.com/pratamaamba/receipt-check) — read-only manifest verification.
+- [Restore Board](https://github.com/pratamaamba/restore-board) — keep recovery work, holds and skips visible.
+- [Checkpoint Index](https://github.com/pratamaamba/checkpoint-index) — pair recovery points with read receipts.
+- [Mirror Cache](https://github.com/pratamaamba/mirror-cache) — inventory read-only archive copies.
 
-I keep [short field notes](https://amba-writes.vercel.app/) about systems and film. Right now I’m interested in restore verification, observability and examples small enough to run on one machine.
+## Archives and field tools
+
+- [Film Journal](https://github.com/pratamaamba/film-journal) · [Frame Notes](https://github.com/pratamaamba/frame-notes) · [Roll Indexer](https://github.com/pratamaamba/roll-indexer)
+- [Frame Catalog](https://github.com/pratamaamba/frame-catalog) · [Sleeve Audit](https://github.com/pratamaamba/sleeve-audit)
+- [Handoff Journal](https://github.com/pratamaamba/handoff-journal) · [Manifest Sieve](https://github.com/pratamaamba/manifest-sieve) · [Packet Inspector](https://github.com/pratamaamba/packet-inspector)
+- [Slot Resolver](https://github.com/pratamaamba/slot-resolver) · [Run Window](https://github.com/pratamaamba/run-window) · [Window Replay](https://github.com/pratamaamba/window-replay)
+- [Tiny Proxy](https://github.com/pratamaamba/tiny-proxy) · [Homelab](https://github.com/pratamaamba/homelab) · [Dotfiles](https://github.com/pratamaamba/dotfiles)
+
+I keep notes about systems, film and field records on the [writing site](https://amba-writes.vercel.app/).
